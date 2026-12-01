@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-30T08:46:39Z",
+ "builtAt": "2026-12-01T01:04:09Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -79,6 +79,17 @@
    "id": "asiae-2026112410511512162"
   },
   {
+   "addedAt": "2026-12-01T01:10:00Z",
+   "batch": "2026-12-01",
+   "category": "개발",
+   "published": "2026-11-28",
+   "source": "아시아경제",
+   "summary": "하남시가 K-컬처 문화도시 추진단에 김동원 공동단장을 영입해 미사 K-컬처 복합단지와 교산 자족용지 10조원 투자유치 추진에 속도를 내기로 했다.",
+   "title": "하남시, K-컬처 추진단에 김동원 영입…교산 10조원 투자유치 속도",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6NUpOWmtwWlpXSGgyTDJieGVscnQxM09yWkgyZ1dUZVNZdEhWc0c1a05HVUF1WDhWalRsZzl2djdzRzRnRnM4RUJBMGN2YnlLYzN1cnh2ZHlzSUY1VUQyc053?oc=5",
+   "id": "asiae-20261128-kculture"
+  },
+  {
    "addedAt": "2026-11-21T00:10:00Z",
    "batch": "2026-11-21",
    "category": "정책",
@@ -123,6 +134,28 @@
    "id": "asiatoday-20261124010009294"
   },
   {
+   "addedAt": "2026-12-01T01:10:00Z",
+   "batch": "2026-12-01",
+   "category": "정책",
+   "published": "2026-11-28",
+   "source": "디스커버리뉴스",
+   "summary": "교산신도시 원주민들의 재정착이 난항을 겪으면서 LH 이주·재정착 관련 지침을 개선해 달라는 요구가 나왔다는 보도.",
+   "title": "하남 교산신도시 원주민 재정착 난항…LH 지침 개선 요구",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FVFdSRmJJR0std3pEN3N0RzFVcUZ5aTUwQmwwRDliX1ZuVUJ0N19PdjJmb1MtNkhEOEU3TzAxTldOV3ZrSVNwbnROZWlyOHB6N1RIbVROcnZjYWlZeVpyWDQ5X1lra3BWZk1YanNycU9Idw?oc=5",
+   "id": "discoverynews-20261128-resettle"
+  },
+  {
+   "addedAt": "2026-12-01T01:03:30Z",
+   "batch": "2026-12-01",
+   "category": "분양",
+   "published": "2026-11-30",
+   "source": "이투데이",
+   "summary": "GH와 iH가 2027년 분양·임대 6434가구(공공분양 5521·공공임대 913) 공급 계획을 밝혔다(LH 물량 제외). 하남교산은 A1·S1블록 1428가구가 GH의 내년 착공 물량으로 포함됐다.",
+   "title": "GH·iH 내년 공공주택 6400가구 공급…광명학온·검암역세권 등 본격화",
+   "url": "https://www.etoday.co.kr/news/view/2652838",
+   "id": "etoday-20261130-gh-supply"
+  },
+  {
    "addedAt": "2026-11-19T01:30:00Z",
    "batch": "2026-11-19",
    "category": "분양",
@@ -156,6 +189,17 @@
    "id": "fnnews-202611181349474785"
   },
   {
+   "addedAt": "2026-12-01T01:00:00Z",
+   "batch": "2026-12-01",
+   "category": "정책",
+   "published": "2026-11-29",
+   "source": "파이낸셜뉴스",
+   "summary": "이현재 하남시장이 11월 27일 김이탁 국토부 1차관을 만나 교산지구 등 신규 공공주택지구의 공업지역 물량 배정·도시첨단산업단지 지정을 요청하고, 2029년 입주를 앞두고 광역교통개선대책 사업이 아직 착공되지 않았으며 생활 SOC 설치도 사업시행자와 합의되지 않았다고 지적했다. 차관은 공업지역 물량 확보에 공감하고 나머지는 검토하겠다고 답했다.",
+   "title": "이현재 하남시장, 국토부에 신도시 자족·교통 대책 요구",
+   "url": "https://www.fnnews.com/news/202611291130578617",
+   "id": "fnnews-202611291130578617"
+  },
+  {
    "addedAt": "2026-11-19T09:00:00Z",
    "batch": "2026-11-19",
    "category": "정책",
@@ -165,6 +209,17 @@
    "title": "하남시장 “교산지구 정상화 시급”…5대 현안 해결 촉구",
    "url": "https://m.go.seoul.co.kr/news/2026/07/09/20260709500108",
    "id": "goseoul-20260709500108"
+  },
+  {
+   "addedAt": "2026-12-01T01:10:00Z",
+   "batch": "2026-12-01",
+   "category": "교통",
+   "published": "2026-11-29",
+   "source": "하남일보",
+   "summary": "2029년 첫 입주를 앞두고 광역교통시설이 제때 갖춰지지 않아 '선교통 후입주' 원칙이 지켜지지 않는다는 비판을 다룬 하남 지역 기사.",
+   "title": "“교산 신도시 선교통 후입주 어디 갔나!”",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FUVBKZFZvMzBPb0xFNk1jTlN1c0l0dnl5MUJHY0FlUWlQM3hTZlcyYm9UWlZTblZtVzJLRnJpYnNDdU52d2t2MW1YOTk1TDVTdjZXMGpPSjJka3VoQlZZckx4ellIU1U?oc=5",
+   "id": "hanamilbo-20261129-transport"
   },
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -187,6 +242,17 @@
    "title": "교산신도시 개발 부담 어디까지 하남시 몫인가? 입주 전 기준 마련 시급",
    "url": "https://www.joongdo.co.kr/web/view.php?key=20261109010002782",
    "id": "joongdo-20261109010002782"
+  },
+  {
+   "addedAt": "2026-12-01T01:10:00Z",
+   "batch": "2026-12-01",
+   "category": "개발",
+   "published": "2026-11-29",
+   "source": "칸(KHARN)",
+   "summary": "경기주택도시공사(GH)가 하남교산 공공주택에 하천·상수도 물의 열을 냉난방에 쓰는 수열에너지 도입 타당성을 검토한다는 보도.",
+   "title": "GH, 하남교산 공공주택 수열 도입 타당성 검토",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1STTFnd19CSkJDVzRESUlBYjdHZ2J2aDU4WmUtWmJPZ3JRSnNIZnZFVWdVSmR5ajZhYmdPOFI3ODBscWZwMWpIQXRZTzNmTHpaYzVuejlR?oc=5",
+   "id": "kharn-20261129-gh-heat"
   },
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -222,6 +288,17 @@
    "id": "mtn-2026090118263391339"
   },
   {
+   "addedAt": "2026-12-01T01:10:00Z",
+   "batch": "2026-12-01",
+   "category": "분양",
+   "published": "2026-11-27",
+   "source": "네이버 프리미엄콘텐츠",
+   "summary": "문화재가 밀집한 교산지구에서 문화재 조사 등으로 사업이 늦어져 후속 블록의 분양 일정이 불투명하다는 분석 기사.",
+   "title": "‘공급 확대’ 외쳐놓고 문화재 밀집지에 3기 신도시…교산, 분양 일정 ‘안갯속’",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNFFQZWZXUGhkUmtzZGV5OE9sN05rRG01ZzJKbXNqSUVKYUFVNGFBVk1VRUJ3dnp3Sl9Obl9vdnZYOVBibUh1MDN4ZThaUEE3QWNZNzFseDBlQ2lNd0xlT2Y0R3IwdS1FMFpsS2JBN3c2UnBZRURyWjF4S1E0RS1LenBKMA?oc=5",
+   "id": "naverpremium-20261127-gyosan"
+  },
+  {
    "addedAt": "2026-11-19T09:00:00Z",
    "batch": "2026-11-19",
    "category": "분양",
@@ -239,7 +316,7 @@
    "catalog": "지구계획(4차) 39개 블록",
    "note": "GH 시행 통합공공임대. (이전에 표기한 '뉴:홈 공공분양 공고설'은 근거가 약해 정정)",
    "period": "미정",
-   "periodNote": "사업승인 완료 · 임대 모집 일정 미발표",
+   "periodNote": "사업승인 완료 · GH 2027년 착공 계획(A1·S1 1428가구, 2026.11 보도) · 임대 모집 일정 미발표",
    "sortKey": "9999-A01",
    "sources": [
     {
@@ -253,12 +330,18 @@
      "source": "나무위키(사용자 편집, 참고용)",
      "title": "교산신도시 블록표",
      "url": "https://namu.wiki/w/%EA%B5%90%EC%82%B0%EC%8B%A0%EB%8F%84%EC%8B%9C"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "이투데이",
+     "title": "GH·iH 내년 공공주택 6400가구 공급…광명학온·검암역세권 등 본격화",
+     "url": "https://www.etoday.co.kr/news/view/2652838"
     }
    ],
    "status": "미정",
    "type": "통합공공임대 (GH)",
    "units": 723,
-   "updatedAt": "2026-11-26T01:00:00Z",
+   "updatedAt": "2026-12-01T01:03:30Z",
    "id": "A1"
   },
   {
@@ -283,13 +366,13 @@
   },
   {
    "block": "A11",
-   "chance": 5,
-   "chanceAt": "2026-11-29",
-   "chanceReason": "착공 목표(2027년)가 A9보다 빠르지만 2026년이 5주 남은 지금까지 공고·예고 보도가 없음. 교산 전체가 1~3년씩 밀리는 추세라 2027년 중 청약이 더 현실적.",
-   "lastFollowUp": "2026-11-18",
+   "chance": 2,
+   "chanceAt": "2026-12-01",
+   "chanceReason": "2026년이 한 달 남았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
+   "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
    "period": "2026년 하반기",
-   "periodNote": "11월 현재 공고 없음",
+   "periodNote": "12월 현재 공고 없음",
    "size": "전용 60㎡ 이하",
    "sortKey": "2026-07",
    "sources": [
@@ -315,7 +398,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 511,
-   "updatedAt": "2026-11-29T00:30:00Z",
+   "updatedAt": "2026-12-01T01:03:30Z",
    "id": "A11"
   },
   {
@@ -552,10 +635,10 @@
   },
   {
    "block": "A20",
-   "chance": 3,
-   "chanceAt": "2026-11-29",
-   "chanceReason": "2025년 설계공모 이후 후속 보도가 없고 11월 말까지 A2 외 공급 공고가 없음. 임대는 보통 준공 무렵 모집해 연내 모집 가능성은 매우 낮고 2027년 이후가 현실적.",
-   "lastFollowUp": "2026-11-18",
+   "chance": 1,
+   "chanceAt": "2026-12-01",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
+   "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
    "period": "2026년 하반기 이후",
    "periodNote": "임대 입주자 모집 방식 · 공고 없음",
@@ -577,7 +660,7 @@
    "status": "예정",
    "type": "통합공공임대 (GH)",
    "units": 249,
-   "updatedAt": "2026-11-29T00:30:00Z",
+   "updatedAt": "2026-12-01T01:03:30Z",
    "id": "A20"
   },
   {
@@ -658,9 +741,9 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-11-29",
-   "chanceReason": "공동시행자 하남도시공사 일정표에 2027.09 본청약이 명시되고 2026.12 착공 계획도 보도돼 진행 신호는 있음. 다만 같은 일정표의 A2 입주(2027.03)가 실제로는 2029.06으로 밀린 데다 문화재 발굴·LH 협의 지연이 이어져 2028년으로 밀릴 가능성이 더 큼.",
-   "lastFollowUp": "2026-11-24",
+   "chanceAt": "2026-12-01",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약과 2026.12 착공 계획이 진행 신호지만, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가되고 A2 입주가 2029.06으로 밀린 전례가 있어 2028년으로 밀릴 가능성이 더 큼.",
+   "lastFollowUp": "2026-11-27",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 2026년 8월 시의회가 전용모기지 원안 이행 촉구.",
    "period": "2027년 9월 본청약 (예정)",
    "periodNote": "사전청약 2023.10 완료(452가구) · 하남도시공사 추진일정상 2027.09 본청약 예정 · 착공 2026.12 계획 보도",
@@ -688,7 +771,7 @@
    "status": "예정",
    "type": "공공분양 (나눔형 뉴:홈, LH)",
    "units": 492,
-   "updatedAt": "2026-11-29T00:30:00Z",
+   "updatedAt": "2026-12-01T01:03:30Z",
    "id": "A5"
   },
   {
@@ -768,13 +851,13 @@
   },
   {
    "block": "A9",
-   "chance": 3,
-   "chanceAt": "2026-11-29",
-   "chanceReason": "2026년이 5주 남았는데 공고·예고 보도가 여전히 없음. 착공 목표가 2028년이고 2025년 설계공모 이후 후속 보도가 없어 2027년 이후 청약이 현실적.",
-   "lastFollowUp": "2026-11-18",
+   "chance": 1,
+   "chanceAt": "2026-12-01",
+   "chanceReason": "2026년이 한 달 남았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
-   "periodNote": "11월 현재 공고 없음",
+   "periodNote": "12월 현재 공고 없음",
    "size": "전용 60㎡ 이하",
    "sortKey": "2026-07",
    "sources": [
@@ -800,7 +883,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 244,
-   "updatedAt": "2026-11-29T00:30:00Z",
+   "updatedAt": "2026-12-01T01:03:30Z",
    "id": "A9"
   },
   {
@@ -990,7 +1073,7 @@
    "catalog": "지구계획(4차) 39개 블록",
    "note": "GH 민간참여 공공주택사업 추진(2025.10).",
    "period": "미정",
-   "periodNote": "사업승인 완료 · 공고 일정 미발표",
+   "periodNote": "사업승인 완료 · GH 2027년 착공 계획(A1·S1 1428가구, 2026.11 보도) · 공고 일정 미발표",
    "sortKey": "9999-S01",
    "sources": [
     {
@@ -1004,12 +1087,18 @@
      "source": "시티뉴스",
      "title": "하남, 교산 공동주택 41% 주택건설승인",
      "url": "http://www.ctnews.co.kr/39834"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "이투데이",
+     "title": "GH·iH 내년 공공주택 6400가구 공급…광명학온·검암역세권 등 본격화",
+     "url": "https://www.etoday.co.kr/news/view/2652838"
     }
    ],
    "status": "미정",
    "type": "공공분양 (GH 민간참여)",
    "units": 705,
-   "updatedAt": "2026-11-26T01:00:00Z",
+   "updatedAt": "2026-12-01T01:03:30Z",
    "id": "S1"
   },
   {
@@ -1066,13 +1155,13 @@
   },
   {
    "block": "S2",
-   "chance": 3,
-   "chanceAt": "2026-11-29",
-   "chanceReason": "2025년 설계공모 이후 후속 보도가 없고 11월 말까지 공고·예고가 없어 연내 청약 가능성은 매우 낮음. 교산 전체 지연 추세를 반영하면 2027년 이후가 현실적.",
-   "lastFollowUp": "2026-11-18",
+   "chance": 1,
+   "chanceAt": "2026-12-01",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 공고·예고가 없음. 11.30 GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
+   "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
    "period": "2026년 하반기 이후",
-   "periodNote": "11월 현재 공고 없음",
+   "periodNote": "12월 현재 공고 없음",
    "sortKey": "2026-08",
    "sources": [
     {
@@ -1091,7 +1180,7 @@
    "status": "예정",
    "type": "분양전환 공공임대·선택형 (GH)",
    "units": 414,
-   "updatedAt": "2026-11-29T00:30:00Z",
+   "updatedAt": "2026-12-01T01:03:30Z",
    "id": "S2"
   },
   {
@@ -1228,8 +1317,8 @@
   }
  ],
  "meta": {
-  "lastRun": "2026-11-30",
-  "lastCount": 0,
-  "finishedAt": "2026-11-30T08:46:19Z"
+  "lastRun": "2026-12-01",
+  "lastCount": 1,
+  "finishedAt": "2026-12-01T01:05:00Z"
  }
 }
