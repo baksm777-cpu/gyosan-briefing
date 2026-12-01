@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-01T01:04:09Z",
+ "builtAt": "2026-12-01T08:49:02Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -55,6 +55,17 @@
    "title": "이현재 하남시장, 교산 자족용지 투자유치부터 광역교통망까지...5대 분야 핵심과제 논의",
    "url": "https://www.ajunews.com/view/20261124141242209",
    "id": "ajunews-20261124141242209"
+  },
+  {
+   "addedAt": "2026-12-01T08:49:00Z",
+   "batch": "2026-12-01",
+   "category": "개발",
+   "published": "2026-12-01",
+   "source": "아주경제",
+   "summary": "이현재 하남시장이 12월 1일 2027년도 예산안(1조988억원, 5.1%↑) 시정연설에서 기업 유치로 2030년까지 10조원 투자를 달성하겠다고 밝혔다. 교산 자족용지(52만5천㎡)에 약 3조원 규모 AI 혁신클러스터를 조성하고, LH 부담의 교산 환경기초시설(3,294억원)·동남로 연결도로(766억원)는 내년 하반기 착공 예정이며 2029년 6월 첫 입주에 맞춰 단계별 시설 점검을 진행한다고 했다.",
+   "title": "이현재 하남시장, 1조988억 원 규모 내년도 예산안 편성...2030년까지 투자 10조 원 유치 추진",
+   "url": "https://www.ajunews.com/view/20261201150239387",
+   "id": "ajunews-20261201-budget2027"
   },
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -308,6 +319,17 @@
    "title": "'3기 신도시' 하남교산 내달 첫 본청약…분양가 17% 올라",
    "url": "https://www.newsis.com/view/NISX20250331_0003120514",
    "id": "newsis-20250331-0003120514"
+  },
+  {
+   "addedAt": "2026-12-01T08:49:00Z",
+   "batch": "2026-12-01",
+   "category": "정책",
+   "published": "2026-12-01",
+   "source": "뉴스투데이24",
+   "summary": "경기주택도시공사(GH)가 하남교산지구 편입 기업을 위한 광암·상산곡 기업이전단지의 이주대책을 공고했다(12월 1일 보도). 세부 대상·일정은 원문 확인이 필요하다.",
+   "title": "GH, 광암·상산곡 기업이전단지 이주대책 공고",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vTVJjQkhlVno1YzZaZC1WdktQcDlQc1hmWHp5TW0wTG15Q1Z1M3dIN2dma0Z6bW1tVXRHdkNueUg0LUNELWdFeHpLS2JGRF82WG85cGpYdkptWElQU21yWHdIWkJCdkFHUEFVVEdn0gFwQVVfeXFMT0NEN2R5d1kwRDRxYS1CX0otMElOa2NVOTV1S3FVTGdaaW1qOHJEcVNqWnN5MjRtWThnc2xUZ0dfRzBONk5vd0NvdHBtU09Sb2lXT1FuR1BXVWxiTk8zX0Q3NVI0TXFuX24zQkd2N1dDUw?oc=5",
+   "id": "newstoday24-20261201-gh-relocation"
   }
  ],
  "blocks": [
@@ -1317,8 +1339,8 @@
   }
  ],
  "meta": {
-  "lastRun": "2026-12-01",
-  "lastCount": 1,
-  "finishedAt": "2026-12-01T01:05:00Z"
+  "finishedAt": "2026-12-01T08:50:00Z",
+  "lastCount": 2,
+  "lastRun": "2026-12-01"
  }
 }
