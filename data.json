@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-03T08:47:57Z",
+ "builtAt": "2026-12-04T08:49:11Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -145,6 +145,17 @@
    "id": "asiatoday-20261124010009294"
   },
   {
+   "addedAt": "2026-12-04T09:00:00Z",
+   "batch": "2026-12-04",
+   "category": "개발",
+   "published": "2026-11-30",
+   "source": "조선일보",
+   "summary": "현재 국내 최고층 모듈러 주택이 13층(GH 용인 영덕)인 가운데, 하남 교산 등에서 25층 안팎 고층 모듈러 공공주택이 추진되고 있다는 조선일보 기사. GH는 교산 A1블록 일부를 PC 모듈러 공법으로 짓는 사업을 추진해 왔다.",
+   "title": "모듈러 주택 국내 최고층… 13층 넘어 25층으로",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYy1BdGhYZWYyZVRLMFcxOWJQejRBUUNGVjlsWFUxdUlTUWVlZXNFMXdKa3BTaFBDczRrV2dsMlNrajFNdVplazdHd0RvVDZFbFVFaEpCcjdkZm5xZDF1YUZMQ2lxUUZpZkZHbG9GNmZaYS1rdlBiMGdTQ24wcnZBUWpOUm5vZ3I0R296SDFB?oc=5",
+   "id": "chosun-20261130-modular-25f"
+  },
+  {
    "addedAt": "2026-12-02T08:48:30Z",
    "batch": "2026-12-02",
    "category": "교통",
@@ -165,6 +176,39 @@
    "title": "하남 교산신도시 원주민 재정착 난항…LH 지침 개선 요구",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FVFdSRmJJR0std3pEN3N0RzFVcUZ5aTUwQmwwRDliX1ZuVUJ0N19PdjJmb1MtNkhEOEU3TzAxTldOV3ZrSVNwbnROZWlyOHB6N1RIbVROcnZjYWlZeVpyWDQ5X1lra3BWZk1YanNycU9Idw?oc=5",
    "id": "discoverynews-20261128-resettle"
+  },
+  {
+   "addedAt": "2026-12-04T09:00:00Z",
+   "batch": "2026-12-04",
+   "category": "교통",
+   "published": "2026-12-03",
+   "source": "딜라이브뉴스",
+   "summary": "교산신도시 핵심 철도인 송파하남선(3호선 연장)에 9호선 둔촌오륜역을 경유·연결하는 방안의 경제성 검토 결론이 한 달 안에 나올 전망이라는 보도. 강동구가 연결 타당성 용역을 진행해 왔고, 하남시의회 등은 계획 변경으로 송파하남선 일정이 늦어지지 않도록 요구해 왔다.",
+   "title": "송파하남선 둔촌오륜 경유, 경제성은?…한달 내 결론난다",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZNl9HZUZCYmZ4QjZUSDZxWlloODRwa1poTWVZemctSDZLRHp4TkU0LTR4U0pjd3RMRF93YzBCTDdKbTFMcHcySmk2NTN4R0h4ZkdRVFVfMURLWXJnQzYxRm1nWC1HUQ?oc=5",
+   "id": "dlive-20261203-songpa-dunchon"
+  },
+  {
+   "addedAt": "2026-12-04T09:00:00Z",
+   "batch": "2026-12-04",
+   "category": "개발",
+   "published": "2026-12-02",
+   "source": "대한경제",
+   "summary": "이현재 하남시장이 대한경제에 2030년까지 10조원 투자 유치와 판교형 앵커기업 유치로 시 재정구조를 바꾸겠다고 밝힌 기사. 하남시는 교산 자족용지 AI 혁신클러스터 등을 투자유치 핵심으로 추진하고 있다.",
+   "title": "이현재 하남시장 “2030년까지 투자 10조원 유치…판교형 앵커기업으로 재정구조 혁신”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pTmM5anhYNWVMMk9ZXzBxNm5CQjRaMEVoUTVmdm1sZ3p6MnNUc3JxSFpGT2dDbFVJZWhzcTJFRlo3anQ5VFI4alktbzBSY2piSksxbkc5ZkZQZHQ3SExCZGNVV0xCSDJWeHNJQVpxdWhNajg?oc=5",
+   "id": "dnews-20261202-mayor-interview"
+  },
+  {
+   "addedAt": "2026-12-04T09:00:00Z",
+   "batch": "2026-12-04",
+   "category": "교통",
+   "published": "2026-12-04",
+   "source": "연합인포맥스",
+   "summary": "12월 4일 공개된 제5차 국가철도망 구축계획(안)에서 수도권 교통난 해소에 35조9천억원이 배정돼 3기 신도시와 신규택지의 교통 여건 개선이 기대된다는 보도(제목 기준).",
+   "title": "3기 신도시·신규택지 숨통…수도권 교통난 해소에 35.9조 투입",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Pc2Nac2NTOUFtTzZtODFCS3pLZkM1b2d0dUk0YTEtcExfZVNoWWk2akktUjVRTThYSWY5SXFxYmNVb1RBTlZBVUdwNGVRR0d6QWdLZXBhYy1qYWhhVEtJc05semh0RWRCSjcwaWV6WmRhb25M?oc=5",
+   "id": "einfomax-20261204-railplan-newtowns"
   },
   {
    "addedAt": "2026-12-01T01:03:30Z",
@@ -244,6 +288,17 @@
    "id": "hanamilbo-20261129-transport"
   },
   {
+   "addedAt": "2026-12-04T09:00:00Z",
+   "batch": "2026-12-04",
+   "category": "개발",
+   "published": "2026-12-01",
+   "source": "하남일보",
+   "summary": "인구 50만 시대를 앞둔 하남시가 교산신도시 등 대규모 입주에 대응하려면 기업 유치를 통한 자족 기반이 필수라고 짚은 하남일보 기사(제목 기준).",
+   "title": "50만 자족도시 하남 기업 없이 미래 없어",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5walRHbWxrZWN4WXdMYS1zdzd1eGJzb0p0WEFpRDZRTVdIb0EwaEtCbmRXbFFYREhfa3QyYmluYjc3NEhYQzE2VlUxY1AtUEdPTmt5RUtXR2dPeUlsNGFaeXVZdVNXMFVwTHc?oc=5",
+   "id": "hanamilbo-20261201-selfsufficient"
+  },
+  {
    "addedAt": "2026-12-02T08:48:30Z",
    "batch": "2026-12-02",
    "category": "개발",
@@ -253,6 +308,17 @@
    "title": "“하남 교산 아파트도 공장에서 찍는다”",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PUE5NX012UW1UZS00S0NiOFFqdkhvTEFIN3JmQzBKV2NzcUhxdjl0b1dobDlJbi1HMDdOa3VDV2N2dk1fM2dJU0twU0lkZGJraHhtRGVfb1Nldlp5NFhhZ3Fibk15SDFEOEE?oc=5",
    "id": "hanamilbo-20261202-modular"
+  },
+  {
+   "addedAt": "2026-12-04T09:00:00Z",
+   "batch": "2026-12-04",
+   "category": "교통",
+   "published": "2026-12-03",
+   "source": "하남 Times",
+   "summary": "GTX-D가 제5차 국가철도망 구축계획(안)에 반영된 뒤, 하남 구간에서 황산역 신설 여부가 남은 과제라고 짚은 하남 지역 언론 기사. 하남시는 GTX-D의 황산·교산 경유를 건의해 왔다.",
+   "title": "확정된 GTX-D노선 ‘황산역’ 신설이 관건",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04SFhBeVNpWkpYMHQ2SDR0UFRUa3JLXzdUdUJMbHhoQ2xXQUZBSXhmclRqQzlhM3YxdTRLT3J4eFBGMGlsejl3MWNzMVRVNGx5NTdrVjNUb2RVQVM0M1hRcFNYeGZ0STRx?oc=5",
+   "id": "hanamtimes-20261203-gtxd-hwangsan"
   },
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -308,6 +374,17 @@
    "title": "GH, 하남교산 공공주택 수열 도입 타당성 검토",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1STTFnd19CSkJDVzRESUlBYjdHZ2J2aDU4WmUtWmJPZ3JRSnNIZnZFVWdVSmR5ajZhYmdPOFI3ODBscWZwMWpIQXRZTzNmTHpaYzVuejlR?oc=5",
    "id": "kharn-20261129-gh-heat"
+  },
+  {
+   "addedAt": "2026-12-04T09:00:00Z",
+   "batch": "2026-12-04",
+   "category": "교통",
+   "published": "2026-12-03",
+   "source": "교차로저널",
+   "summary": "이광재 국회의원(하남갑)이 제5차 국가철도망 구축계획(안)에 위례신사선 하남연장과 GTX-D·F가 반영된 것을 두고 하남이 교통 오지에서 벗어날 계기라고 밝혔다는 보도.",
+   "title": "[하남] “하남, 100조 투자 확보로 교통 오지에서 완전히 벗어날 것”",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yam0zVVh4SS1rOElwNl94ckVfWlNnS3E3RVd1TUl4QTZzSWNSbnAwMUJweHBVX3BkZ2dPdjJMYklCYU5ZdENCZzkzUjQ2d3NueUdWcHhZTjZKa3Excjh0RV85Z0h3Wkk?oc=5",
+   "id": "kocus-20261203-leekj-transport"
   },
   {
    "addedAt": "2026-12-03T08:47:26Z",
@@ -385,6 +462,17 @@
    "title": "'3기 신도시' 하남교산 내달 첫 본청약…분양가 17% 올라",
    "url": "https://www.newsis.com/view/NISX20250331_0003120514",
    "id": "newsis-20250331-0003120514"
+  },
+  {
+   "addedAt": "2026-12-04T09:00:00Z",
+   "batch": "2026-12-04",
+   "category": "분양",
+   "published": "2026-12-03",
+   "source": "뉴시스",
+   "summary": "3기 신도시 분양 성적이 지구별로 극명하게 갈리고, 철도 교통망 여건이 청약 흥행을 좌우하고 있다는 뉴시스 분석 기사(제목 기준).",
+   "title": "3기 신도시 분양 성적 극과 극…철도교통망에 희비 갈려",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOUZuRHppQUt5ZU9OemlFMHBkQnAxMHR6OV9zT3M5WmswSV9YZ0o4Ykp2ZWNMNTFuS0hLQTdVRlQ1TXhqMHNMRmNlZFBBS0lDaU8tNklGeE1aQzlEa196R9IBeEFVX3lxTE9FX0dnYUM2ZmhkcmdlVk10OW5PemE3aENlZzhxbFI0Vm82dlB0VkVVeUQ5R05qbDlzaG1KX1ZSdDdGM29DSDRnZGNZNGVzeGQwQWlYZDVWWnk2MnkwWDFlODkxQm02VWthOFNxN05kYnp1YTE2LUF2cA?oc=5",
+   "id": "newsis-20261203-newtown-sales"
   },
   {
    "addedAt": "2026-12-01T08:49:00Z",
@@ -465,9 +553,9 @@
   },
   {
    "block": "A11",
-   "chance": 2,
-   "chanceAt": "2026-12-03",
-   "chanceReason": "2026년이 한 달 남았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
+   "chance": 1,
+   "chanceAt": "2026-12-04",
+   "chanceReason": "2026년이 4주 남았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
    "period": "2026년 하반기",
@@ -497,7 +585,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 511,
-   "updatedAt": "2026-12-03T08:47:26Z",
+   "updatedAt": "2026-12-04T09:00:00Z",
    "id": "A11"
   },
   {
@@ -735,7 +823,7 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-03",
+   "chanceAt": "2026-12-04",
    "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
@@ -759,7 +847,7 @@
    "status": "예정",
    "type": "통합공공임대 (GH)",
    "units": 249,
-   "updatedAt": "2026-12-03T08:47:26Z",
+   "updatedAt": "2026-12-04T09:00:00Z",
    "id": "A20"
   },
   {
@@ -840,8 +928,8 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-03",
-   "chanceReason": "하남도시공사 일정표의 2027.09 본청약과 2026.12 착공 계획이 진행 신호지만, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가되고 A2 입주가 2029.06으로 밀린 전례가 있어 2028년으로 밀릴 가능성이 더 큼.",
+   "chanceAt": "2026-12-04",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가돼 2028년으로 밀릴 가능성이 더 큼.",
    "lastFollowUp": "2026-11-27",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 2026년 8월 시의회가 전용모기지 원안 이행 촉구.",
    "period": "2027년 9월 본청약 (예정)",
@@ -870,7 +958,7 @@
    "status": "예정",
    "type": "공공분양 (나눔형 뉴:홈, LH)",
    "units": 492,
-   "updatedAt": "2026-12-03T08:47:26Z",
+   "updatedAt": "2026-12-04T09:00:00Z",
    "id": "A5"
   },
   {
@@ -951,8 +1039,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-03",
-   "chanceReason": "2026년이 한 달 남았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-04",
+   "chanceReason": "2026년이 4주 남았는데 공고·예고가 없고, 최근 보도(11.30 GH 내년 공급계획)에도 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -982,7 +1070,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 244,
-   "updatedAt": "2026-12-03T08:47:26Z",
+   "updatedAt": "2026-12-04T09:00:00Z",
    "id": "A9"
   },
   {
@@ -1255,7 +1343,7 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-03",
+   "chanceAt": "2026-12-04",
    "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 공고·예고가 없음. 11.30 GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
@@ -1279,7 +1367,7 @@
    "status": "예정",
    "type": "분양전환 공공임대·선택형 (GH)",
    "units": 414,
-   "updatedAt": "2026-12-03T08:47:26Z",
+   "updatedAt": "2026-12-04T09:00:00Z",
    "id": "S2"
   },
   {
@@ -1416,8 +1504,8 @@
   }
  ],
  "meta": {
-  "lastRun": "2026-12-03",
-  "lastCount": 2,
-  "finishedAt": "2026-12-03T08:49:00Z"
+  "finishedAt": "2026-12-04T08:49:00Z",
+  "lastCount": 8,
+  "lastRun": "2026-12-04"
  }
 }
