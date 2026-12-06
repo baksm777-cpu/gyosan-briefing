@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-05T08:48:15Z",
+ "builtAt": "2026-12-06T08:48:07Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -200,6 +200,17 @@
    "id": "dnews-20261202-mayor-interview"
   },
   {
+   "addedAt": "2026-12-06T08:47:33Z",
+   "batch": "2026-12-06",
+   "category": "교통",
+   "published": "2026-12-06",
+   "source": "이데일리",
+   "summary": "기존 GTX 사업도 지연되는 가운데 입주를 앞둔 3기 신도시에 새로 반영된 GTX 노선은 개통까지 9년가량 걸린다고 지적한 기사로, 하남교산과 송파하남선 상황도 함께 다뤘다.",
+   "title": "GTX, 기존 계획도 지지부진한데…곧 입주 3기신도시엔 '9년 뒤 개통'",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFR5MjNIa3p1NXFIdWd6bF9NV0NydEwyVW5JRGdYWmZKdHBoRjVNY254c1FoU1U4UUtkdzRWYXhPcWQ2eVUzTWx6ODBNamVFUDRKOHhtYW9sOVZEQjg5Zk1oVDZXU1p3WXBZMVdXSmZ1aE5XVHMwbmJFUmNsc28wTQ?oc=5",
+   "id": "edaily-20261206-gtx-9years"
+  },
+  {
    "addedAt": "2026-12-04T09:00:00Z",
    "batch": "2026-12-04",
    "category": "교통",
@@ -308,6 +319,17 @@
    "title": "“하남 교산 아파트도 공장에서 찍는다”",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PUE5NX012UW1UZS00S0NiOFFqdkhvTEFIN3JmQzBKV2NzcUhxdjl0b1dobDlJbi1HMDdOa3VDV2N2dk1fM2dJU0twU0lkZGJraHhtRGVfb1Nldlp5NFhhZ3Fibk15SDFEOEE?oc=5",
    "id": "hanamilbo-20261202-modular"
+  },
+  {
+   "addedAt": "2026-12-06T08:47:33Z",
+   "batch": "2026-12-06",
+   "category": "교통",
+   "published": "2026-12-06",
+   "source": "하남일보",
+   "summary": "하남일보가 위례신사선 하남 연장·GTX-D·F의 제5차 국가철도망 반영을 이현재 하남시장의 발품 행정 성과로 조명하며 교산을 포함한 하남 철도망 변화를 다뤘다.",
+   "title": "이현재 발품 행정, 하남 철도 지도 바꿔",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9POGNNVVU1UlpCc1ZQa3dHTVZ5X2FDdlJWWldRbTVEd1N3NWNfS1Z1WDdzank4MHFPazJTRjFSOW81UHNBM1hYaDNhRE1CM1VTZmdkcmJxY1NfQ2dDZFlPUXZjWDVKcEg0R1E?oc=5",
+   "id": "hanamilbo-20261206-rail-map"
   },
   {
    "addedAt": "2026-12-04T09:00:00Z",
@@ -475,6 +497,17 @@
    "id": "news1-20261205-council-transport"
   },
   {
+   "addedAt": "2026-12-06T08:47:33Z",
+   "batch": "2026-12-06",
+   "category": "교통",
+   "published": "2026-12-06",
+   "source": "뉴스1",
+   "summary": "제5차 국가철도망 계획에 GTX-D·E·F가 반영됐지만 하남교산 등 3기 신도시 광역교통개선대책 사업의 87%(89개 중 77개)가 당초 일정보다 늦어졌다고 짚은 기사로, 첫 입주 이후 교통 공백 우려를 다뤘다.",
+   "title": "GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% '지각'",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43dTlsNXZpcGkyekFNbk1SVW1UV0hqVmd0VEFMNWRBM3MwTC1tSHpfTldUNHRVN3l0cFZhYjE3OURrWHdJSm9UcjZBbEt4aDJhMjBmT2tZV1pGbWs?oc=5",
+   "id": "news1-20261206-transport-87pct"
+  },
+  {
    "addedAt": "2026-11-19T09:00:00Z",
    "batch": "2026-11-19",
    "category": "분양",
@@ -576,7 +609,7 @@
   {
    "block": "A11",
    "chance": 1,
-   "chanceAt": "2026-12-05",
+   "chanceAt": "2026-12-06",
    "chanceReason": "2026년이 4주도 남지 않았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
@@ -845,7 +878,7 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-05",
+   "chanceAt": "2026-12-06",
    "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
@@ -950,7 +983,7 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-05",
+   "chanceAt": "2026-12-06",
    "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가돼 2028년으로 밀릴 가능성이 더 큼.",
    "lastFollowUp": "2026-11-27",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 2026년 8월 시의회가 전용모기지 원안 이행 촉구.",
@@ -1061,8 +1094,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-05",
-   "chanceReason": "2026년이 4주도 남지 않았는데 공고·예고가 없고, 최근 보도에도 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-06",
+   "chanceReason": "2026년이 4주도 남지 않았는데 공고·예고가 없고, 12월 초 보도도 교통·철도망 위주로 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -1365,7 +1398,7 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-05",
+   "chanceAt": "2026-12-06",
    "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
@@ -1526,8 +1559,8 @@
   }
  ],
  "meta": {
-  "finishedAt": "2026-12-05T08:47:46Z",
-  "lastCount": 2,
-  "lastRun": "2026-12-05"
+  "lastRun": "2026-12-06",
+  "lastCount": 3,
+  "finishedAt": "2026-12-06T08:50:00Z"
  }
 }
