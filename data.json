@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-06T08:48:07Z",
+ "builtAt": "2026-12-07T08:48:31Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -332,6 +332,17 @@
    "id": "hanamilbo-20261206-rail-map"
   },
   {
+   "addedAt": "2026-12-07T08:48:00Z",
+   "batch": "2026-12-07",
+   "category": "개발",
+   "published": "2026-12-07",
+   "source": "하남일보",
+   "summary": "하남시와 LH가 편의시설 확충을 위해 협력하기로 했다는 하남일보 보도로, 하남교산 공공주택 관련 내용이 함께 다뤄졌습니다(본문 세부 미확인, 제목 기준).",
+   "title": "하남시-LH, 편의시설 확충 맞손",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfSmc3aFlrRjhIQUxpNFBfU3VwZDJ5SWEtcFJZYkNPeXVYaUVHWUpxTkFaTDI3eW0wVi1DLUpHTnpzZVZlR3V2UVNlTnhoUEZOcF9Dc2RUS0ZZaDlOOTBJNVpVSHlweEFvcWc?oc=5",
+   "id": "hanamilbo-20261207-lh-amenities"
+  },
+  {
    "addedAt": "2026-12-04T09:00:00Z",
    "batch": "2026-12-04",
    "category": "교통",
@@ -354,6 +365,17 @@
    "id": "hanamtimes-20261205-edu-office-site"
   },
   {
+   "addedAt": "2026-12-07T08:48:00Z",
+   "batch": "2026-12-07",
+   "category": "정책",
+   "published": "2026-12-07",
+   "source": "하남 Times",
+   "summary": "하남 Times가 하남교산 원주민의 재정착과 향후 생활 대책 문제를 짚은 기사입니다(본문 미확인, 제목 기준).",
+   "title": "“하남교산 원주민의 미래는 어디에 있는가”",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wanlkQ01ySl9WUGg2RFp3N2JzbjNmYk1FQnQ1d2xTQ25IYnlMUll3SmJLamNQVjU5SDVmWktkaHNBYWFTazVmNWRDR2ZFWDhNX1Vhb2hPbXUzUGRPSGVra01DM1RfcTVY?oc=5",
+   "id": "hanamtimes-20261207-native-future"
+  },
+  {
    "addedAt": "2026-11-19T09:00:00Z",
    "batch": "2026-11-19",
    "category": "교통",
@@ -374,6 +396,17 @@
    "title": "교산지구 개발 앞두고...하남교육지원청 신설 급물살",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yOHg4T2pjdXRBZ1F6WFZ2V1lWZC1wUVBSVV9IRU5WNzlVVXBhQW1HVGpFa2JILXpkUkdJdmFIMEQ2NjZSWF9lYkV3dVY2eDRsTHE4QTYxVnBMdmUtaXJWZ2EwUjVjdThh0gFoQVVfeXFMT3I4eDhPamN1dEFnUXpYVnZXWVZkLXBRUFJVX0hFTlY3OVVVcGFBbUdUakVrYkgtemRSR0l2YUgwRDY2NlJYX2ViRXd1VjZ4NGxMcThBNjFWcEx2ZS1pclZnYTBSNWN1OGE?oc=5",
    "id": "ifm-20261203-edu-office"
+  },
+  {
+   "addedAt": "2026-12-07T08:48:00Z",
+   "batch": "2026-12-07",
+   "category": "정책",
+   "published": "2026-12-07",
+   "source": "인천일보",
+   "summary": "하남시의회(정혜영 의원 등)가 원도심 정비와 자족도시 전환 해법을 찾는 정책간담회를 열었습니다. 교산신도시 자족 기능과 연계한 논의가 함께 보도됐습니다(본문 세부 미확인).",
+   "title": "하남시의회, 원도심 정비·자족도시 도약 해법 모색을 위한 정책간담회 개최",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkU1FENTNtSXVHcEl0WDhCOGF3WWRRTi0yNnpNYlNGYVRfeElKN3NxLWwyc3I3VDFrTHgwWUd0T3Y3NU5ZRDZvSEN3UE5qWVprSTRfdDBiWVV3b2p2UEluWmF3SF9KMjJTdklRRlJTNlA?oc=5",
+   "id": "incheonilbo-20261207-council-selfsufficient"
   },
   {
    "addedAt": "2026-11-22T00:10:00Z",
@@ -609,7 +642,7 @@
   {
    "block": "A11",
    "chance": 1,
-   "chanceAt": "2026-12-06",
+   "chanceAt": "2026-12-07",
    "chanceReason": "2026년이 4주도 남지 않았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
@@ -640,7 +673,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 511,
-   "updatedAt": "2026-12-05T08:47:46Z",
+   "updatedAt": "2026-12-07T08:48:00Z",
    "id": "A11"
   },
   {
@@ -878,7 +911,7 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-06",
+   "chanceAt": "2026-12-07",
    "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
@@ -902,7 +935,7 @@
    "status": "예정",
    "type": "통합공공임대 (GH)",
    "units": 249,
-   "updatedAt": "2026-12-05T08:47:46Z",
+   "updatedAt": "2026-12-07T08:48:00Z",
    "id": "A20"
   },
   {
@@ -983,8 +1016,8 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-06",
-   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가돼 2028년으로 밀릴 가능성이 더 큼.",
+   "chanceAt": "2026-12-07",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가돼 2028년으로 밀릴 가능성이 더 큼. 12.07 기준 신규 블록 보도 없음.",
    "lastFollowUp": "2026-11-27",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 2026년 8월 시의회가 전용모기지 원안 이행 촉구.",
    "period": "2027년 9월 본청약 (예정)",
@@ -1013,7 +1046,7 @@
    "status": "예정",
    "type": "공공분양 (나눔형 뉴:홈, LH)",
    "units": 492,
-   "updatedAt": "2026-12-05T08:47:46Z",
+   "updatedAt": "2026-12-07T08:48:00Z",
    "id": "A5"
   },
   {
@@ -1094,8 +1127,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-06",
-   "chanceReason": "2026년이 4주도 남지 않았는데 공고·예고가 없고, 12월 초 보도도 교통·철도망 위주로 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-07",
+   "chanceReason": "2026년이 4주도 남지 않았는데 공고·예고가 없고, 12월 첫 주 보도도 철도망·자족도시 위주로 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -1125,7 +1158,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 244,
-   "updatedAt": "2026-12-05T08:47:46Z",
+   "updatedAt": "2026-12-07T08:48:00Z",
    "id": "A9"
   },
   {
@@ -1398,7 +1431,7 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-06",
+   "chanceAt": "2026-12-07",
    "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
@@ -1422,7 +1455,7 @@
    "status": "예정",
    "type": "분양전환 공공임대·선택형 (GH)",
    "units": 414,
-   "updatedAt": "2026-12-05T08:47:46Z",
+   "updatedAt": "2026-12-07T08:48:00Z",
    "id": "S2"
   },
   {
@@ -1559,8 +1592,8 @@
   }
  ],
  "meta": {
-  "lastRun": "2026-12-06",
+  "finishedAt": "2026-12-07T08:50:00Z",
   "lastCount": 3,
-  "finishedAt": "2026-12-06T08:50:00Z"
+  "lastRun": "2026-12-07"
  }
 }
