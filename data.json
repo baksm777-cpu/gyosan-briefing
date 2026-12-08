@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-07T08:48:31Z",
+ "builtAt": "2026-12-08T08:48:29Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -200,6 +200,17 @@
    "id": "dnews-20261202-mayor-interview"
   },
   {
+   "addedAt": "2026-12-08T09:30:00+09:00",
+   "batch": "2026-12-08",
+   "category": "개발",
+   "published": "2026-12-08",
+   "source": "대한경제",
+   "summary": "하남시가 12월 8일 2027년 핵심 신규 사업과 중장기 비전을 공개하며 2030년까지 10조 원 투자 유치 목표를 재확인했다. 같은 날 다른 보도들은 '2027년 지하철 5철 시대'(9호선 2031년·3호선 2032년 개통 추진)도 함께 다뤘다.",
+   "title": "하남시, 내년도 핵심 신규 사업·중장기 비전 공개…“2030년까지 10조 원 투자 유치”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15WjhUdFd4Ym4yb1gzM0lTejlEWXE1Y0pGV21WUmRnYnRVU0twRWhsR2ZndmJNZmlfRWc1dW5zeWp3NElKMDduWUU3Umh6a1VtR",
+   "id": "dnews-20261208-hanam-2027-vision"
+  },
+  {
    "addedAt": "2026-12-06T08:47:33Z",
    "batch": "2026-12-06",
    "category": "교통",
@@ -288,6 +299,17 @@
    "id": "goseoul-20260709500108"
   },
   {
+   "addedAt": "2026-12-08T09:30:00+09:00",
+   "batch": "2026-12-08",
+   "category": "정책",
+   "published": "2026-12-08",
+   "source": "국제뉴스",
+   "summary": "강성삼 경기도의원이 GH 동부사업단, 하남교산 주민생계조합 관계자와 간담회를 열고 주민생계조합이 교산지구 훼손지 복구 정비사업에 참여하는 방안을 논의했다. 조합은 LH 지장물 해체공사 등에 이어 GH 후속 사업 참여를 요청했다.",
+   "title": "강성삼 경기도의원, 하남교산 주민생계조합 훼손지 복구사업 참여 방안 논의",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54eFhEUWZRZFp3aUU4MjhHX3dNeUFtLXczMUVRbTRVOUZjeWRGNDBzNnFxdG00YVZoU004a1JQUU9pb3h2VlBfbXpmeXh1WW9CS",
+   "id": "gukjenews-20261208-livelihood-coop"
+  },
+  {
    "addedAt": "2026-12-01T01:10:00Z",
    "batch": "2026-12-01",
    "category": "교통",
@@ -343,6 +365,17 @@
    "id": "hanamilbo-20261207-lh-amenities"
   },
   {
+   "addedAt": "2026-12-08T09:30:00+09:00",
+   "batch": "2026-12-08",
+   "category": "정책",
+   "published": "2026-12-08",
+   "source": "하남일보",
+   "summary": "하남일보가 교산신도시 원주민 재정착 문제와 관련해 이광재 국회의원(하남갑)의 해법을 짚었다.",
+   "title": "이광재 의원, 교산 원주민 재정착 해법 있나!",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zM1lweU9fNnVXY0tIN2JvdHo2bnU3TlVNX2x6ZHdwWWZvREVrNW93a3VrNnRYRGpCN3owaUJURkNGRFdiVGg0VTNmUWNwNjc2R",
+   "id": "hanamilbo-20261208-leekj-resettle"
+  },
+  {
    "addedAt": "2026-12-04T09:00:00Z",
    "batch": "2026-12-04",
    "category": "교통",
@@ -374,6 +407,17 @@
    "title": "“하남교산 원주민의 미래는 어디에 있는가”",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wanlkQ01ySl9WUGg2RFp3N2JzbjNmYk1FQnQ1d2xTQ25IYnlMUll3SmJLamNQVjU5SDVmWktkaHNBYWFTazVmNWRDR2ZFWDhNX1Vhb2hPbXUzUGRPSGVra01DM1RfcTVY?oc=5",
    "id": "hanamtimes-20261207-native-future"
+  },
+  {
+   "addedAt": "2026-12-08T09:30:00+09:00",
+   "batch": "2026-12-08",
+   "category": "교통",
+   "published": "2026-12-08",
+   "source": "하남 Times",
+   "summary": "하남 Times는 하남교산이 하남의 철도교통 중심지로 떠오르고 있다고 보도했다(제5차 국가철도망 계획 반영 이후 후속 보도).",
+   "title": "하남교산, 하남 철도교통 중심지로 '급부상'",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVkZwMkZiWUV3WHdONzVOUG9KYi1sOUsyd2l5SmpMZERsZ0dlSEJNdFZfc1BDRzk5UmtmWGw2V2ZyYUtPRGlUaFRQZjdTUndxb",
+   "id": "hanamtimes-20261208-rail-hub"
   },
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -642,8 +686,8 @@
   {
    "block": "A11",
    "chance": 1,
-   "chanceAt": "2026-12-07",
-   "chanceReason": "2026년이 4주도 남지 않았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-08",
+   "chanceReason": "2026년이 3주여 남았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
    "period": "2026년 하반기",
@@ -911,8 +955,8 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-07",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-08",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.08 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
    "period": "2026년 하반기 이후",
@@ -1016,8 +1060,8 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-07",
-   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가돼 2028년으로 밀릴 가능성이 더 큼. 12.07 기준 신규 블록 보도 없음.",
+   "chanceAt": "2026-12-08",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가돼 2028년으로 밀릴 가능성이 더 큼. 12.08 기준 신규 블록 보도 없음.",
    "lastFollowUp": "2026-11-27",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 2026년 8월 시의회가 전용모기지 원안 이행 촉구.",
    "period": "2027년 9월 본청약 (예정)",
@@ -1127,8 +1171,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-07",
-   "chanceReason": "2026년이 4주도 남지 않았는데 공고·예고가 없고, 12월 첫 주 보도도 철도망·자족도시 위주로 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-08",
+   "chanceReason": "2026년이 3주여 남았는데 공고·예고가 없고, 12.08 하남시 내년 사업 발표 보도도 철도·자족도시 위주로 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -1431,8 +1475,8 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-07",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12월 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-08",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.08 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
    "period": "2026년 하반기 이후",
@@ -1592,8 +1636,8 @@
   }
  ],
  "meta": {
-  "finishedAt": "2026-12-07T08:50:00Z",
-  "lastCount": 3,
-  "lastRun": "2026-12-07"
+  "lastRun": "2026-12-08",
+  "lastCount": 4,
+  "finishedAt": "2026-12-08T08:48:09Z"
  }
 }
