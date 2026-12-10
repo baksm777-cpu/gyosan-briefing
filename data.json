@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-09T08:48:42Z",
+ "builtAt": "2026-12-10T08:48:06Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -66,6 +66,17 @@
    "title": "이현재 하남시장, 1조988억 원 규모 내년도 예산안 편성...2030년까지 투자 10조 원 유치 추진",
    "url": "https://www.ajunews.com/view/20261201150239387",
    "id": "ajunews-20261201-budget2027"
+  },
+  {
+   "addedAt": "2026-12-10T09:05:00Z",
+   "batch": "2026-12-10",
+   "category": "개발",
+   "published": "2026-12-10",
+   "source": "아주경제",
+   "summary": "미국 카네기멜론대 부학장이 하남시를 찾아 이현재 시장과 AI 인재양성·교육·연구 협력과 교산 AI혁신클러스터(자족용지) 내 글로벌 캠퍼스 운영 방안을 논의했다. 교산 AI혁신클러스터에는 CMU·싱가포르국립대 글로벌 멀티캠퍼스 등이 계획돼 있다.",
+   "title": "이현재 하남시장, 카네기멜론대와 AI 인재양성 논의...교산 글로벌 캠퍼스 조성 추진",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByMThOTnlWdktwSjhDY1Z4bV9JSFRUazZDT09IdGk2ZmV6ekxBT3pIOHJGMm43bFRWbUR",
+   "id": "ajunews-20261210-cmu-ai-campus"
   },
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -420,6 +431,17 @@
    "id": "hanamtimes-20261208-rail-hub"
   },
   {
+   "addedAt": "2026-12-10T09:05:00Z",
+   "batch": "2026-12-10",
+   "category": "정책",
+   "published": "2026-12-10",
+   "source": "하남 Times",
+   "summary": "하남교산지구 원주민 대토(代土) 주상복합 2개 필지 사업이 본궤도에 올랐다는 하남 Times 보도(원문 세부 내용 미확인).",
+   "title": "하남교산 대토 주상복합 2개 필지 ‘본궤도’",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sd21ta1hDbzg4MVhUTDhLMlFxdzdzRkgxOVI5dG5VSjBzcmw1MGlkNzJOUUw5SHhobXR",
+   "id": "hanamtimes-20261210-daeto-mixeduse"
+  },
+  {
    "addedAt": "2026-11-19T09:00:00Z",
    "batch": "2026-11-19",
    "category": "교통",
@@ -517,6 +539,17 @@
    "title": "[하남] 교산 원주민재정착위·고센산업, 대토 주상복합 M3 공동사업 추진",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwM1k0RGVfeXNZaFlIVFk0ZXA2X0h2RFJIM25CVVZ5Z0I2b21sX2FmbFRUSTd3MmZKbXJ4dl92dG1NNUZiWERTaGVLMC1RUkxJZ3gwbzZ5eFVfNmU3aGxLNXVyOFVhMVU?oc=5",
    "id": "kocus-20261203-resettle-m3"
+  },
+  {
+   "addedAt": "2026-12-10T09:05:00Z",
+   "batch": "2026-12-10",
+   "category": "정책",
+   "published": "2026-12-07",
+   "source": "교차로저널",
+   "summary": "하남교산 원주민 재정착 문제와 관련해 '원주민도 신도시 주민이다'라는 제목의 성명서가 발표됐다는 교차로저널 보도(발표 주체·세부 요구는 원문 미확인).",
+   "title": "[성명서] “원주민도 신도시 주민이다”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XVy1MMk9ETjdILUlZR09paVNFZHUyUFRjcWpVRFk3RkVQRlA3TkFvUDNiYTlkbHpGQjU",
+   "id": "kocus-20261207-native-statement"
   },
   {
    "addedAt": "2026-12-09T09:05:00Z",
@@ -708,8 +741,8 @@
   {
    "block": "A11",
    "chance": 1,
-   "chanceAt": "2026-12-09",
-   "chanceReason": "2026년이 3주 남짓 남았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-10",
+   "chanceReason": "2026년이 3주가량 남았는데 공고·예고가 없고, 11.30 GH 내년 공급계획 보도에서도 교산은 A1·S1 착공 물량으로만 언급됨. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
    "period": "2026년 하반기",
@@ -977,8 +1010,8 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-09",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12.09 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-10",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.10 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
    "period": "2026년 하반기 이후",
@@ -1082,8 +1115,8 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-09",
-   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가돼 2028년으로 밀릴 가능성이 더 큼. 12.09 기준 신규 블록 보도 없음.",
+   "chanceAt": "2026-12-10",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서도 교산 분양 일정이 '안갯속'으로 평가돼 2028년으로 밀릴 가능성이 더 큼. 12.10 기준 신규 블록 보도 없음.",
    "lastFollowUp": "2026-11-27",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 2026년 8월 시의회가 전용모기지 원안 이행 촉구.",
    "period": "2027년 9월 본청약 (예정)",
@@ -1193,8 +1226,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-09",
-   "chanceReason": "2026년이 3주 남짓 남았는데 공고·예고가 없고, 12.08~09 하남시 내년 사업 보도도 철도·자족도시 위주로 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-10",
+   "chanceReason": "2026년이 3주가량 남았는데 공고·예고가 없고, 12.08~10 하남시 보도도 철도·AI클러스터 위주로 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -1497,8 +1530,8 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-09",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12.09 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-10",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.10 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
    "period": "2026년 하반기 이후",
@@ -1658,8 +1691,8 @@
   }
  ],
  "meta": {
-  "lastRun": "2026-12-09",
-  "lastCount": 2,
-  "finishedAt": "2026-12-09T09:07:00Z"
+  "lastRun": "2026-12-10",
+  "lastCount": 3,
+  "finishedAt": "2026-12-10T09:06:00Z"
  }
 }
