@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-11T08:49:08Z",
+ "builtAt": "2026-12-12T08:49:18Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -464,6 +464,17 @@
    "id": "hankyung-20261208-transfer-center"
   },
   {
+   "addedAt": "2026-12-12T08:50:00Z",
+   "batch": "2026-12-12",
+   "category": "개발",
+   "published": "2026-12-09",
+   "source": "한국경제",
+   "summary": "하남시는 9일 2030년까지 10조원 투자 유치 목표를 밝히며, 올해 우량기업 13곳 유치(1조원 투자·일자리 2500여 개)와 3조원 규모 교산 AI 혁신클러스터 사업자 선정 성과를 내세웠다. 미사 K-컬처지구·감일2지구는 내년 지구 지정을 목표로 한다.",
+   "title": "하남, 10조 투자 유치로 ‘제2의 판교’ 도약",
+   "url": "https://www.hankyung.com/article/202612098903h",
+   "id": "hankyung-20261209-10tril-pangyo"
+  },
+  {
    "addedAt": "2026-12-03T08:47:26Z",
    "batch": "2026-12-03",
    "category": "정책",
@@ -561,6 +572,28 @@
    "title": "[성명서] “원주민도 신도시 주민이다”",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XVy1MMk9ETjdILUlZR09paVNFZHUyUFRjcWpVRFk3RkVQRlA3TkFvUDNiYTlkbHpGQjU",
    "id": "kocus-20261207-native-statement"
+  },
+  {
+   "addedAt": "2026-12-12T08:50:00Z",
+   "batch": "2026-12-12",
+   "category": "정책",
+   "published": "2026-12-08",
+   "source": "경기일보",
+   "summary": "경기도 내 3기 신도시(하남교산 포함)에서 명도소송이 2천600건에 이르며, 이재명 대통령이 별도 입법 검토를 주문했다.",
+   "title": "경기도내 3기 신도시 명도소송 2천600건…李대통령, 별도 입법 검토 주문",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByVDdUMFZZazA4NWJSejJQS1BVUVhncHVJOW5uNkdHRzJQY1NkTkZRVzM2M3EwWl9TMkZpQmhWa2VuVGhvWG50eWptT09UTThWWDNqVnRNZEg1V28?oc=5",
+   "id": "kyeonggi-20261208-eviction-suits"
+  },
+  {
+   "addedAt": "2026-12-12T08:50:00Z",
+   "batch": "2026-12-12",
+   "category": "분양",
+   "published": "2026-12-08",
+   "source": "매일일보",
+   "summary": "매일일보 3기 신도시 기획 기사로, 첫 입주가 시작됐지만 하남교산 등 3기 신도시 공급 정상화는 여전히 어렵다고 짚었다.",
+   "title": "3기 신도시 첫 입주 불구 공급 정상화는 ‘난망’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84ZWh4aXg4UHlUdW5xTUExUzNheWVQSm1za21QcUJURjdLOEFzbzlPVXIxOGozcDBOcmJvN0hMeGJqSTZ0MW5mWlQ0TWR2aVpfMkRvclRZUUlYQU94cWJBTURCaTU?oc=5",
+   "id": "mi-20261208-supply-normalize"
   },
   {
    "addedAt": "2026-12-09T09:05:00Z",
@@ -673,6 +706,17 @@
    "id": "newsis-20261203-newtown-sales"
   },
   {
+   "addedAt": "2026-12-12T08:50:00Z",
+   "batch": "2026-12-12",
+   "category": "교통",
+   "published": "2026-12-10",
+   "source": "뉴스핌",
+   "summary": "국가계획안에 위례신사선 하남 연장이 반영됐지만 본선조차 착공하지 못한 상황이라 하남 연장이 실제로 이뤄질지 의문이 제기된다는 분석 기사.",
+   "title": "본선도 첫삽 못 떴는데…위례신사선 하남 연장 현실화 '물음표'",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6N1FwenFMUWtiNjdrUGp3VS1LNmpRWUxON25hcVdPSkR5Rm5zTkNlblVsZ2w4M0xOV0E2TUtrSURNMXNndVhOQUhmaVNQaURVV1dIaGhDZ1V3Tlk0?oc=5",
+   "id": "newspim-20261210-wirye-sinsa-hanam"
+  },
+  {
    "addedAt": "2026-12-01T08:49:00Z",
    "batch": "2026-12-01",
    "category": "정책",
@@ -682,6 +726,17 @@
    "title": "GH, 광암·상산곡 기업이전단지 이주대책 공고",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vTVJjQkhlVno1YzZaZC1WdktQcDlQc1hmWHp5TW0wTG15Q1Z1M3dIN2dma0Z6bW1tVXRHdkNueUg0LUNELWdFeHpLS2JGRF82WG85cGpYdkptWElQU21yWHdIWkJCdkFHUEFVVEdn0gFwQVVfeXFMT0NEN2R5d1kwRDRxYS1CX0otMElOa2NVOTV1S3FVTGdaaW1qOHJEcVNqWnN5MjRtWThnc2xUZ0dfRzBONk5vd0NvdHBtU09Sb2lXT1FuR1BXVWxiTk8zX0Q3NVI0TXFuX24zQkd2N1dDUw?oc=5",
    "id": "newstoday24-20261201-gh-relocation"
+  },
+  {
+   "addedAt": "2026-12-12T08:50:00Z",
+   "batch": "2026-12-12",
+   "category": "교통",
+   "published": "2026-12-07",
+   "source": "시정일보",
+   "summary": "김기상 강동구의회 부의장이 구정질문에서 송파하남선(3호선 연장)의 둔촌오륜역 연결 등 4대 현안을 점검했다. 송파하남선 경유지 변경 논의는 교산 철도 개통 일정과 관련된 사안이다.",
+   "title": "[구정질문] 김기상 강동구의회 부의장, 3호선 둔촌오륜역 연결·중학교 과밀 등 4대 현안 점검",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Zdkd0dTVjUXBvZFBobEljbm1vc0NYOVZnR1M3VXNyb0RzckVoRHhQdmRVbDltblhDVDlkWHR6YnhoV0RCVDNWU1E5Znl6RDMtMG1RY3pJVlRHY2NYanB1UGVxdkdtZ0NaUTg4?oc=5",
+   "id": "sijung-20261207-dunchon-oryun"
   },
   {
    "addedAt": "2026-12-02T08:48:30Z",
@@ -752,8 +807,8 @@
   {
    "block": "A11",
    "chance": 1,
-   "chanceAt": "2026-12-11",
-   "chanceReason": "2026년이 3주 남짓 남았는데 공고·예고가 없고, 12.11 경기도 브리프도 교산 교통대책 20건 중 18건 미착공 등 지연을 지적함. 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-12",
+   "chanceReason": "2026년이 3주도 안 남았는데 공고·예고가 없고, 12.11 경기도 브리프도 교산 교통대책 대부분 미착공 등 지연을 지적함. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
    "period": "2026년 하반기",
@@ -783,7 +838,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 511,
-   "updatedAt": "2026-12-11T09:20:00Z",
+   "updatedAt": "2026-12-12T08:50:00Z",
    "id": "A11"
   },
   {
@@ -1021,7 +1076,7 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-11",
+   "chanceAt": "2026-12-12",
    "chanceReason": "설계공모 이후 후속 보도가 없고 12.11 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
@@ -1045,7 +1100,7 @@
    "status": "예정",
    "type": "통합공공임대 (GH)",
    "units": 249,
-   "updatedAt": "2026-12-11T09:20:00Z",
+   "updatedAt": "2026-12-12T08:50:00Z",
    "id": "A20"
   },
   {
@@ -1126,8 +1181,8 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-11",
-   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서 교산 분양 일정이 '안갯속'으로 평가됨. 12.11 기준 A5 관련 신규 보도 없어 2028년으로 밀릴 가능성이 더 큼.",
+   "chanceAt": "2026-12-12",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 이후 착공·공고 예고 보도가 없고, 11.27 보도에서 교산 분양 일정이 '안갯속'으로 평가됨. 12.12 기준 A5 관련 신규 보도 없어 2028년으로 밀릴 가능성이 더 큼.",
    "lastFollowUp": "2026-11-27",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 2026년 8월 시의회가 전용모기지 원안 이행 촉구.",
    "period": "2027년 9월 본청약 (예정)",
@@ -1156,7 +1211,7 @@
    "status": "예정",
    "type": "공공분양 (나눔형 뉴:홈, LH)",
    "units": 492,
-   "updatedAt": "2026-12-11T09:20:00Z",
+   "updatedAt": "2026-12-12T08:50:00Z",
    "id": "A5"
   },
   {
@@ -1237,8 +1292,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-11",
-   "chanceReason": "2026년이 3주 남짓 남았는데 공고·예고가 없고, 최근 보도에도 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-12",
+   "chanceReason": "2026년이 3주도 안 남았는데 공고·예고가 없고, 12.12까지의 보도에도 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -1268,7 +1323,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 244,
-   "updatedAt": "2026-12-11T09:20:00Z",
+   "updatedAt": "2026-12-12T08:50:00Z",
    "id": "A9"
   },
   {
@@ -1541,7 +1596,7 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-11",
+   "chanceAt": "2026-12-12",
    "chanceReason": "설계공모 이후 후속 보도가 없고 12.11 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
@@ -1565,7 +1620,7 @@
    "status": "예정",
    "type": "분양전환 공공임대·선택형 (GH)",
    "units": 414,
-   "updatedAt": "2026-12-11T09:20:00Z",
+   "updatedAt": "2026-12-12T08:50:00Z",
    "id": "S2"
   },
   {
@@ -1702,8 +1757,8 @@
   }
  ],
  "meta": {
-  "finishedAt": "2026-12-11T09:22:00Z",
-  "lastCount": 1,
-  "lastRun": "2026-12-11"
+  "finishedAt": "2026-12-12T08:52:00Z",
+  "lastCount": 5,
+  "lastRun": "2026-12-12"
  }
 }
