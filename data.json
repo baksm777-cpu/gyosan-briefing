@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-21T08:52:28Z",
+ "builtAt": "2026-12-22T08:49:25Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -222,6 +222,17 @@
    "id": "dnews-20261208-hanam-2027-vision"
   },
   {
+   "addedAt": "2026-12-22T08:50:00Z",
+   "batch": "2026-12-22",
+   "category": "교통",
+   "published": "2026-12-22",
+   "source": "동아일보",
+   "summary": "정부가 제5차 대도시권 광역교통 시행계획(2026~2030년)을 확정했다. 위례신사선 하남 연장이 새로 포함됐고, 전국 광역교통망에 약 149조 원을 투입한다.",
+   "title": "정부, 위신선 하남 연장-서울지하철 2호선 김포 연장 추진",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5NWRza0g4MjE0cGRVYlhFVmJ6OWpHc1JZQXVmUGZnSUhsMGhvVGpRT3Q4cGtnZjJwc1RoUzU2REJFZDVmNmxXOGgwWVk4NGVlTTd4ZGQxQlFLOWVpYW5HZTQ0WWRLSGx1MnVZYnNGOHItazR5TUHSAWZBVV95cUxOUWlXVW1ncTl5U2R4LTVESDdYMUxZdXYteUFROGM4X2V3eWpEWHZ6Ymo5dUlKY0tEdnlQT0pBeXFhSlMyeXQ1Q1l1cTlvWTAyaFh0aFpYV3hSbTRmMW93aUZ4djdZUlE?oc=5",
+   "id": "donga-20261222-transport-plan5"
+  },
+  {
    "addedAt": "2026-12-06T08:47:33Z",
    "batch": "2026-12-06",
    "category": "교통",
@@ -253,6 +264,17 @@
    "title": "집만 짓는 3기 신도시…교통·일자리·학교는 '거북이걸음'",
    "url": "https://www.eroun.net/news/articleView.html?idxno=99250",
    "id": "eroun-20261216-newtown-slow-infra"
+  },
+  {
+   "addedAt": "2026-12-22T08:50:00Z",
+   "batch": "2026-12-22",
+   "category": "개발",
+   "published": "2026-12-22",
+   "source": "이로운넷",
+   "summary": "하남시가 11월 26일부터 12월 21일까지 2027년 주요업무계획 보고회를 마치고 내년 계획을 확정했다. 교산 AI 혁신클러스터 유치를 통한 자족기능 강화와 교산지구 학교복합시설(상반기 설계·하반기 착공)이 핵심 사업에 포함됐다.",
+   "title": "하남시, 연내 2027년 시정 설계 매듭…민선9기 '실행의 해' 조기 가동",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=99990",
+   "id": "eroun-20261222-hanam-2027-plan"
   },
   {
    "addedAt": "2026-12-01T01:03:30Z",
@@ -739,6 +761,17 @@
    "id": "naverpremium-20261127-gyosan"
   },
   {
+   "addedAt": "2026-12-22T08:50:00Z",
+   "batch": "2026-12-22",
+   "category": "교통",
+   "published": "2026-12-21",
+   "source": "NBN미디어",
+   "summary": "하남의 철도 호재는 개통 전 생활 여건부터 따져봐야 한다고 짚은 부동산 칼럼(본문 미확인, 제목 기준).",
+   "title": "[윤준의 부동산수첩] 하남 철도 호재, 개통 전 생활부터 계산해야",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1SjJTOEVYbFBmTEQ0ZDZNd1dyekFzRll4WHk3c1hsOENIYVpqZW9fVC1QTm1oX0NVTE9TMk02TUJGUkJkZVVRcWNEY3RYaVRxd2pqcldjemNVcmQxQUlWVzBPdERhUdIBakFVX3lxTFBQNjJQa0dUWkRWYmxwc2NiVUk0MXZ2X2ltNk5iQWxfa2pBQ2lHSDNlWlVlckNyN0ZqMEl4ZGZOM2ZVSWY1MFNIYTA0ODZvY19DNGM2MWdxcDZZOUFuVTJwdDhUbERFTWNPTnc?oc=5",
+   "id": "nbn-20261221-hanam-rail-column"
+  },
+  {
    "addedAt": "2026-12-05T08:47:46Z",
    "batch": "2026-12-05",
    "category": "교통",
@@ -838,6 +871,17 @@
    "id": "sdnews-20261214-leekj-budget"
   },
   {
+   "addedAt": "2026-12-22T08:50:00Z",
+   "batch": "2026-12-22",
+   "category": "정책",
+   "published": "2026-12-22",
+   "source": "서울신문",
+   "summary": "조창민 하남시의회 부의장이 12월 21일 전국뉴홈총연합회와 간담회를 열고 하남교산 등 뉴홈 입주예정자의 금융 부담을 논의했다. 연합회는 중도금 이자후불제 도입과, 교산 A5블록 등에서 전용모기지 한도를 줄이는 '방공제' 개선을 건의했다.",
+   "title": "조창민 하남시의회 부의장, 뉴홈 입주예정자와 다시 머리 맞대… 청년·신혼부부 내 집 마련 지원 이어간다",
+   "url": "https://go.seoul.co.kr/news/newsView.php?id=20261222500172",
+   "id": "seoul-20261222-newhome-a5-meeting"
+  },
+  {
    "addedAt": "2026-12-12T08:50:00Z",
    "batch": "2026-12-12",
    "category": "교통",
@@ -864,7 +908,7 @@
   {
    "block": "A1",
    "catalog": "지구계획(4차) 39개 블록",
-   "note": "GH 시행 통합공공임대. (이전에 표기한 '뉴:홈 공공분양 공고설'은 근거가 약해 정정)",
+   "note": "GH 시행 통합공공임대. 하남시가 A1블록에 청년특화주택 208세대를 조성하려고 국토부 공모를 신청(2026.12.08 공개, 선정 결과 미발표).",
    "period": "미정",
    "periodNote": "사업승인 완료 · GH 2027년 착공 계획(A1·S1 1428가구, 2026.11 보도) · 임대 모집 일정 미발표",
    "sortKey": "9999-A01",
@@ -886,12 +930,18 @@
      "source": "이투데이",
      "title": "GH·iH 내년 공공주택 6400가구 공급…광명학온·검암역세권 등 본격화",
      "url": "https://www.etoday.co.kr/news/view/2652838"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "대한경제",
+     "title": "하남시, 내년도 핵심 신규 사업·중장기 비전 공개…“2030년까지 10조 원 투자 유치”",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081523045270470"
     }
    ],
    "status": "미정",
    "type": "통합공공임대 (GH)",
    "units": 723,
-   "updatedAt": "2026-12-01T01:03:30Z",
+   "updatedAt": "2026-12-22T08:50:00Z",
    "id": "A1"
   },
   {
@@ -917,8 +967,8 @@
   {
    "block": "A11",
    "chance": 1,
-   "chanceAt": "2026-12-21",
-   "chanceReason": "2026년이 10일밖에 남지 않았는데 공고·예고가 없고, 12.21까지 보도도 교통·조명·자족 이슈만 다룸. 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-22",
+   "chanceReason": "2026년이 9일밖에 남지 않았는데 공고·예고가 없고, 12.22까지 A11 분양을 다룬 새 보도도 없음. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
    "period": "2026년 하반기",
@@ -948,7 +998,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 511,
-   "updatedAt": "2026-12-20T09:05:00Z",
+   "updatedAt": "2026-12-22T08:50:00Z",
    "id": "A11"
   },
   {
@@ -1186,8 +1236,8 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-21",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12.21 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-22",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.22 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
    "period": "2026년 하반기 이후",
@@ -1210,7 +1260,7 @@
    "status": "예정",
    "type": "통합공공임대 (GH)",
    "units": 249,
-   "updatedAt": "2026-12-20T09:05:00Z",
+   "updatedAt": "2026-12-22T08:50:00Z",
    "id": "A20"
   },
   {
@@ -1291,10 +1341,10 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-21",
-   "chanceReason": "하남도시공사 일정표의 2027.09 본청약·2026.12 착공 계획이 진행 신호지만 12.21까지 착공·공고 예고 보도가 없고, 교산 분양 일정이 '안갯속'으로 평가됨(11.27). 2028년으로 밀릴 가능성이 더 큼.",
-   "lastFollowUp": "2026-11-27",
-   "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 2026년 8월 시의회가 전용모기지 원안 이행 촉구.",
+   "chanceAt": "2026-12-22",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약 계획과 전용모기지 조건 확정 보도는 진행 신호지만, 2026.12 착공 계획이 12.22까지 확인되지 않고 공고 예고도 없음. 2028년으로 밀릴 가능성이 더 큼.",
+   "lastFollowUp": "2026-12-22",
+   "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 전용모기지 조건은 기존안대로 확정된 것으로 보도(2026.12.22), 입주예정자들은 방공제 개선·중도금 이자후불제를 추가 건의.",
    "period": "2027년 9월 본청약 (예정)",
    "periodNote": "사전청약 2023.10 완료(452가구) · 하남도시공사 추진일정상 2027.09 본청약 예정 · 착공 2026.12 계획 보도",
    "sortKey": "2027-09",
@@ -1316,12 +1366,18 @@
      "source": "하남도시공사",
      "title": "추진일정 - 하남도시공사 (2027.09 사전청약(A5)부지 본청약 예정)",
      "url": "https://www.huic.co.kr/www/contents.do?key=271"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "서울신문",
+     "title": "조창민 하남시의회 부의장, 뉴홈 입주예정자와 다시 머리 맞대… 청년·신혼부부 내 집 마련 지원 이어간다",
+     "url": "https://go.seoul.co.kr/news/newsView.php?id=20261222500172"
     }
    ],
    "status": "예정",
    "type": "공공분양 (나눔형 뉴:홈, LH)",
    "units": 492,
-   "updatedAt": "2026-12-20T09:05:00Z",
+   "updatedAt": "2026-12-22T08:50:00Z",
    "id": "A5"
   },
   {
@@ -1402,8 +1458,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-21",
-   "chanceReason": "2026년이 10일밖에 남지 않았는데 공고·예고가 없고, 12.21까지 보도도 교통·조명·자족 이슈뿐 A9 분양 언급이 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-22",
+   "chanceReason": "2026년이 9일밖에 남지 않았는데 공고·예고가 없고, 12.22까지 A9 분양을 다룬 새 보도도 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -1433,7 +1489,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 244,
-   "updatedAt": "2026-12-20T09:05:00Z",
+   "updatedAt": "2026-12-22T08:50:00Z",
    "id": "A9"
   },
   {
@@ -1706,8 +1762,8 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-21",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12.21 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-22",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.22 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
    "period": "2026년 하반기 이후",
@@ -1730,7 +1786,7 @@
    "status": "예정",
    "type": "분양전환 공공임대·선택형 (GH)",
    "units": 414,
-   "updatedAt": "2026-12-20T09:05:00Z",
+   "updatedAt": "2026-12-22T08:50:00Z",
    "id": "S2"
   },
   {
@@ -1867,8 +1923,8 @@
   }
  ],
  "meta": {
-  "lastRun": "2026-12-21",
-  "lastCount": 2,
-  "finishedAt": "2026-12-21T09:22:00Z"
+  "finishedAt": "2026-12-22T08:51:00Z",
+  "lastCount": 4,
+  "lastRun": "2026-12-22"
  }
 }
