@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-22T08:49:25Z",
+ "builtAt": "2026-12-23T08:49:47Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -165,6 +165,17 @@
    "title": "모듈러 주택 국내 최고층… 13층 넘어 25층으로",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYy1BdGhYZWYyZVRLMFcxOWJQejRBUUNGVjlsWFUxdUlTUWVlZXNFMXdKa3BTaFBDczRrV2dsMlNrajFNdVplazdHd0RvVDZFbFVFaEpCcjdkZm5xZDF1YUZMQ2lxUUZpZkZHbG9GNmZaYS1rdlBiMGdTQ24wcnZBUWpOUm5vZ3I0R296SDFB?oc=5",
    "id": "chosun-20261130-modular-25f"
+  },
+  {
+   "addedAt": "2026-12-23T08:50:00Z",
+   "batch": "2026-12-23",
+   "category": "정책",
+   "published": "2026-12-22",
+   "source": "조선일보",
+   "summary": "하남시민 대상 여론조사의 높은 만족도(제목 기준 94.7%)를 들어 이현재 하남시장의 시정 성과를 소개한 기사(본문 일부만 확인).",
+   "title": "\"하남에 계속 살고싶다\"… 시민 만족도 94.7% 이끌어낸 이현재표 혁신",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXlfZzhKRTFLcVNVZ0M3QUtOdkQ0WUx2amlJT2Fud1M3ZXpKZFdtTU1JWXlObXdTcWJJbjR0RFF4T1RVN1lJR2J4b3lId3pwdzdPa2hPazlUc3lVMGRHX1NHODhfOVhIakIwT3ljTnBlN3REblR4aXVyeTdQVW1qYXFCT2NjQUFIcDg4cjVEc3o?oc=5",
+   "id": "chosun-20261222-hanam-innovation"
   },
   {
    "addedAt": "2026-12-02T08:48:30Z",
@@ -673,6 +684,17 @@
    "id": "kocus-20261207-native-statement"
   },
   {
+   "addedAt": "2026-12-23T08:50:00Z",
+   "batch": "2026-12-23",
+   "category": "정책",
+   "published": "2026-12-23",
+   "source": "KPI뉴스",
+   "summary": "정병용 하남시의회 의장이 방송 인터뷰에서 밝힌 제10대 의회 운영 방향을 소개한 기사. 지난 7월 GTX-D 하남교산 연결 등 4개 광역철도 확충 건의안을 대표 발의해 만장일치로 채택됐고, 내년 9월 개청 목표인 하남교육지원청 신설에 기대를 나타냈다.",
+   "title": "정병용 하남시의회 의장 \"결과로 답하는 의회 되겠다\"",
+   "url": "https://kpinews.kr/newsView/1065579348207978",
+   "id": "kpinews-20261223-council-chair"
+  },
+  {
    "addedAt": "2026-12-12T08:50:00Z",
    "batch": "2026-12-12",
    "category": "정책",
@@ -893,6 +915,28 @@
    "id": "sijung-20261207-dunchon-oryun"
   },
   {
+   "addedAt": "2026-12-23T08:50:00Z",
+   "batch": "2026-12-23",
+   "category": "개발",
+   "published": "2026-12-22",
+   "source": "시사오늘",
+   "summary": "철거를 앞둔 하남 교산지구 현장에 남은 길고양이를 구조하는 봉사자들의 사연을 전한 기사. 사료 공급과 구조를 이어 가기 어렵고 병원비 부담도 남아 있으며, 구조한 고양이를 보낼 곳도 정해지지 않았다고 호소했다.",
+   "title": "철거 코앞인데…“제발 한아이씩만 구조해 주세요” [길 위의 변화]",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207170",
+   "id": "sisaon-20261222-gyosan-cats"
+  },
+  {
+   "addedAt": "2026-12-23T08:50:00Z",
+   "batch": "2026-12-23",
+   "category": "교통",
+   "published": "2026-12-23",
+   "source": "서프라이즈뉴스",
+   "summary": "제5차 대도시권 광역교통시행계획에 남양주시 철도 5개·도로 1개 노선이 확정됐고, 교산을 지나는 송파하남선(3호선)의 남양주 연장은 추가검토사업으로 반영됐다. 추가검토사업은 장래 여건 변화에 따라 추진 여부를 검토하는 사업이다.",
+   "title": "남양주시, 제5차 광역교통시행계획 철도 5개·도로 1개 노선 확정…송파하남선 연장 추가검토사업 반영",
+   "url": "http://www.surprisenews.kr/news/articleView.html?idxno=746045",
+   "id": "surprisenews-20261223-songpa-hanam-namyangju"
+  },
+  {
    "addedAt": "2026-12-02T08:48:30Z",
    "batch": "2026-12-02",
    "category": "교통",
@@ -967,8 +1011,8 @@
   {
    "block": "A11",
    "chance": 1,
-   "chanceAt": "2026-12-22",
-   "chanceReason": "2026년이 9일밖에 남지 않았는데 공고·예고가 없고, 12.22까지 A11 분양을 다룬 새 보도도 없음. 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-23",
+   "chanceReason": "2026년이 8일밖에 남지 않았는데 공고·예고가 없고, 12.23까지 A11 분양을 다룬 새 보도도 없음. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
    "period": "2026년 하반기",
@@ -998,7 +1042,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 511,
-   "updatedAt": "2026-12-22T08:50:00Z",
+   "updatedAt": "2026-12-23T08:50:00Z",
    "id": "A11"
   },
   {
@@ -1236,8 +1280,8 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-22",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12.22 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-23",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.23 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
    "period": "2026년 하반기 이후",
@@ -1260,7 +1304,7 @@
    "status": "예정",
    "type": "통합공공임대 (GH)",
    "units": 249,
-   "updatedAt": "2026-12-22T08:50:00Z",
+   "updatedAt": "2026-12-23T08:50:00Z",
    "id": "A20"
   },
   {
@@ -1341,8 +1385,8 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-22",
-   "chanceReason": "하남도시공사 일정표의 2027.09 본청약 계획과 전용모기지 조건 확정 보도는 진행 신호지만, 2026.12 착공 계획이 12.22까지 확인되지 않고 공고 예고도 없음. 2028년으로 밀릴 가능성이 더 큼.",
+   "chanceAt": "2026-12-23",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약 계획과 전용모기지 조건 확정 보도는 진행 신호지만, 2026.12 착공 계획이 12.23까지 확인되지 않고 공고 예고도 없음. 2028년으로 밀릴 가능성이 더 큼.",
    "lastFollowUp": "2026-12-22",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 전용모기지 조건은 기존안대로 확정된 것으로 보도(2026.12.22), 입주예정자들은 방공제 개선·중도금 이자후불제를 추가 건의.",
    "period": "2027년 9월 본청약 (예정)",
@@ -1377,7 +1421,7 @@
    "status": "예정",
    "type": "공공분양 (나눔형 뉴:홈, LH)",
    "units": 492,
-   "updatedAt": "2026-12-22T08:50:00Z",
+   "updatedAt": "2026-12-23T08:50:00Z",
    "id": "A5"
   },
   {
@@ -1458,8 +1502,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-22",
-   "chanceReason": "2026년이 9일밖에 남지 않았는데 공고·예고가 없고, 12.22까지 A9 분양을 다룬 새 보도도 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-23",
+   "chanceReason": "2026년이 8일밖에 남지 않았는데 공고·예고가 없고, 12.23까지 A9 분양을 다룬 새 보도도 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -1489,7 +1533,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 244,
-   "updatedAt": "2026-12-22T08:50:00Z",
+   "updatedAt": "2026-12-23T08:50:00Z",
    "id": "A9"
   },
   {
@@ -1762,8 +1806,8 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-22",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12.22 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-23",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.23 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
    "period": "2026년 하반기 이후",
@@ -1786,7 +1830,7 @@
    "status": "예정",
    "type": "분양전환 공공임대·선택형 (GH)",
    "units": 414,
-   "updatedAt": "2026-12-22T08:50:00Z",
+   "updatedAt": "2026-12-23T08:50:00Z",
    "id": "S2"
   },
   {
@@ -1923,8 +1967,8 @@
   }
  ],
  "meta": {
-  "finishedAt": "2026-12-22T08:51:00Z",
+  "finishedAt": "2026-12-23T08:51:00Z",
   "lastCount": 4,
-  "lastRun": "2026-12-22"
+  "lastRun": "2026-12-23"
  }
 }
