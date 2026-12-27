@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-26T08:49:24Z",
+ "builtAt": "2026-12-27T08:49:04Z",
  "articles": [
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -464,6 +464,17 @@
    "id": "hanamilbo-20261217-house-price"
   },
   {
+   "addedAt": "2026-12-27T08:55:00Z",
+   "batch": "2026-12-27",
+   "category": "개발",
+   "published": "2026-12-27",
+   "source": "하남일보",
+   "summary": "하남 교산이 국내 AI 산업의 중심지로 떠오르고 있다는 하남일보 보도. (본문 미확인, 제목 기준)",
+   "title": "하남 교산, 대한민국 AI 심장부로 뜬다",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkM1lFOGd6MzJ3VU1WZTFwb1pEMVRIWV9WTU5SU1Z6VF9aLW5teFNhYWxIckJ6dW9tMWwxYXZDUGVxaHA5Ymdla1p1R0RPaDMtR1BpNHdjR2dUWjA3c2lSSTdYSWwwVUZjMGc?oc=5",
+   "id": "hanamilbo-20261227-ai-heart"
+  },
+  {
    "addedAt": "2026-12-04T09:00:00Z",
    "batch": "2026-12-04",
    "category": "교통",
@@ -539,6 +550,17 @@
    "title": "하남교산, 새로운 도시조명 밤풍경 달라진다",
    "url": "http://www.hanamtimes.com/news/articleView.html?idxno=13461",
    "id": "hanamtimes-20261221-city-lighting"
+  },
+  {
+   "addedAt": "2026-12-27T08:55:00Z",
+   "batch": "2026-12-27",
+   "category": "교통",
+   "published": "2026-12-27",
+   "source": "하남 Times",
+   "summary": "교산을 지나는 송파하남선의 남양주 연장이 떠오르면서 하남이 얻고 잃을 점을 짚은 하남 Times 기사. (본문 미확인, 제목 기준)",
+   "title": "송파하남선 남양주 연장 급부상 ‘하남의 득실’",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtZnpPcll5WmhxOGd6Z0VlRjc3TUlNdFZUNWtMNFdSOGN4bEg2UDZHQXk4VC0zYnZvQzg5OHpIOU00aEhhcU1VVzNBREoxU1F2ZGRKM3FKc1lyVXMwaW8tNWU2ZjZMOUlE?oc=5",
+   "id": "hanamtimes-20261227-line3-namyangju"
   },
   {
    "addedAt": "2026-11-19T09:00:00Z",
@@ -1022,8 +1044,8 @@
   {
    "block": "A11",
    "chance": 1,
-   "chanceAt": "2026-12-26",
-   "chanceReason": "2026년이 5일밖에 남지 않았는데 공고·예고가 없고, 12.26까지 A11 분양을 다룬 새 보도도 없음. 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-27",
+   "chanceReason": "2026년이 4일밖에 남지 않았는데 공고·예고가 없고, 12.27까지 A11 분양을 다룬 새 보도도 찾지 못함. 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "2027년 착공·2030년 완공 목표.",
    "period": "2026년 하반기",
@@ -1053,7 +1075,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 511,
-   "updatedAt": "2026-12-26T08:49:30Z",
+   "updatedAt": "2026-12-27T08:55:00Z",
    "id": "A11"
   },
   {
@@ -1291,8 +1313,8 @@
   {
    "block": "A20",
    "chance": 1,
-   "chanceAt": "2026-12-26",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12.26 현재 모집 공고·예고가 없음. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-27",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.27 현재 모집 공고·예고를 찾지 못함. 임대는 준공 무렵 모집하는 방식이라 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "분양이 아닌 임대 블록.",
    "period": "2026년 하반기 이후",
@@ -1315,7 +1337,7 @@
    "status": "예정",
    "type": "통합공공임대 (GH)",
    "units": 249,
-   "updatedAt": "2026-12-26T08:49:30Z",
+   "updatedAt": "2026-12-27T08:55:00Z",
    "id": "A20"
   },
   {
@@ -1396,8 +1418,8 @@
    "block": "A5",
    "catalog": "지구계획(4차) 39개 블록",
    "chance": 30,
-   "chanceAt": "2026-12-26",
-   "chanceReason": "하남도시공사 일정표의 2027.09 본청약 계획과 전용모기지 조건 확정 보도는 진행 신호지만, 2026.12 착공 계획이 12.26까지 확인되지 않고 공고 예고도 없음. 2028년으로 밀릴 가능성이 더 큼.",
+   "chanceAt": "2026-12-27",
+   "chanceReason": "하남도시공사 일정표의 2027.09 본청약 계획과 전용모기지 조건 확정 보도는 진행 신호지만, 2026.12 착공 계획이 12.27까지 확인되지 않고 공고 예고도 없음. 2028년으로 밀릴 가능성이 더 큼.",
    "lastFollowUp": "2026-12-22",
    "note": "전용 46~59㎡. 사전청약 추정 분양가 59㎡ 약 4억5천만원. 전용모기지 조건은 기존안대로 확정된 것으로 보도(2026.12.22), 입주예정자들은 방공제 개선·중도금 이자후불제를 추가 건의.",
    "period": "2027년 9월 본청약 (예정)",
@@ -1432,7 +1454,7 @@
    "status": "예정",
    "type": "공공분양 (나눔형 뉴:홈, LH)",
    "units": 492,
-   "updatedAt": "2026-12-26T08:49:30Z",
+   "updatedAt": "2026-12-27T08:55:00Z",
    "id": "A5"
   },
   {
@@ -1513,8 +1535,8 @@
   {
    "block": "A9",
    "chance": 1,
-   "chanceAt": "2026-12-26",
-   "chanceReason": "2026년이 5일밖에 남지 않았는데 공고·예고가 없고, 12.26까지 A9 분양을 다룬 새 보도도 없음. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
+   "chanceAt": "2026-12-27",
+   "chanceReason": "2026년이 4일밖에 남지 않았는데 공고·예고가 없고, 12.27까지 A9 분양을 다룬 새 보도도 찾지 못함. 착공 목표 2028년을 감안하면 2027년 이후 청약이 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "GH 기본설계공모 진행. 2028년 착공·2031년 완공 목표.",
    "period": "2026년 하반기",
@@ -1544,7 +1566,7 @@
    "status": "예정",
    "type": "공공분양 (GH)",
    "units": 244,
-   "updatedAt": "2026-12-26T08:49:30Z",
+   "updatedAt": "2026-12-27T08:55:00Z",
    "id": "A9"
   },
   {
@@ -1817,8 +1839,8 @@
   {
    "block": "S2",
    "chance": 1,
-   "chanceAt": "2026-12-26",
-   "chanceReason": "설계공모 이후 후속 보도가 없고 12.26 현재 공고·예고가 없음. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
+   "chanceAt": "2026-12-27",
+   "chanceReason": "설계공모 이후 후속 보도가 없고 12.27 현재 공고·예고를 찾지 못함. GH 내년 공급계획 보도에도 교산 분양 물량 언급이 없어 2027년 이후가 현실적.",
    "lastFollowUp": "2026-11-30",
    "note": "일정 기간 임대 후 분양전환.",
    "period": "2026년 하반기 이후",
@@ -1841,7 +1863,7 @@
    "status": "예정",
    "type": "분양전환 공공임대·선택형 (GH)",
    "units": 414,
-   "updatedAt": "2026-12-26T08:49:30Z",
+   "updatedAt": "2026-12-27T08:55:00Z",
    "id": "S2"
   },
   {
@@ -1978,8 +2000,8 @@
   }
  ],
  "meta": {
-  "finishedAt": "2026-12-26T08:49:30Z",
-  "lastCount": 0,
-  "lastRun": "2026-12-26"
+  "finishedAt": "2026-12-27T08:55:00Z",
+  "lastCount": 2,
+  "lastRun": "2026-12-27"
  }
 }
